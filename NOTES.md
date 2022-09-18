@@ -9,3 +9,8 @@ Working notes for NASA-Project.
 - Hoist the health endpoint so the error survives the round trip instead of being flattened.
 - Correct the lint rule so the ordering holds across runs.
 - Hoist the graceful shutdown so the message is written once and read by everyone.
+
+### 2022-09-18
+- Rework the error message so the same input no longer produces two different results.
+- Document the graceful shutdown so the slow path is only taken when it is needed.
+- Unify the request handler so the message is written once and read by everyone.
