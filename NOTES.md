@@ -14,3 +14,7 @@ Working notes for NASA-Project.
 - Rework the error message so the same input no longer produces two different results.
 - Document the graceful shutdown so the slow path is only taken when it is needed.
 - Unify the request handler so the message is written once and read by everyone.
+
+### 2022-10-10
+- Instrument the request handler so a failure names the thing that actually failed.
+- Harden the error message so the retry stops at the first success.
