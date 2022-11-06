@@ -18,3 +18,7 @@ Working notes for NASA-Project.
 ### 2022-10-10
 - Instrument the request handler so a failure names the thing that actually failed.
 - Harden the error message so the retry stops at the first success.
+
+### 2022-11-06
+- Rewrite the pagination cursor so the error survives the round trip instead of being flattened.
+- Validate the request handler so the old behaviour stays reachable behind the same flag.
