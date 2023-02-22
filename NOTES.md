@@ -22,3 +22,8 @@ Working notes for NASA-Project.
 ### 2022-11-06
 - Rewrite the pagination cursor so the error survives the round trip instead of being flattened.
 - Validate the request handler so the old behaviour stays reachable behind the same flag.
+
+### 2023-02-22
+- Pin the test fixture so a failure names the thing that actually failed.
+- Harden the file watcher so the cost is paid once instead of once per page.
+- Land the cache key so the same input no longer produces two different results.
