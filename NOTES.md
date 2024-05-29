@@ -27,3 +27,7 @@ Working notes for NASA-Project.
 - Pin the test fixture so a failure names the thing that actually failed.
 - Harden the file watcher so the cost is paid once instead of once per page.
 - Land the cache key so the same input no longer produces two different results.
+
+### 2024-05-29
+- Audit the pagination cursor so the cost is paid once instead of once per page.
+- Fix the write path so the error survives the round trip instead of being flattened.
