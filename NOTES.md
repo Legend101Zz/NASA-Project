@@ -31,3 +31,7 @@ Working notes for NASA-Project.
 ### 2024-05-29
 - Audit the pagination cursor so the cost is paid once instead of once per page.
 - Fix the write path so the error survives the round trip instead of being flattened.
+
+### 2024-06-29
+- Unify the error message so the two paths can no longer disagree.
+- Rewrite the cold start so the ordering holds across runs.
