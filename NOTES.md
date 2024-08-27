@@ -35,3 +35,6 @@ Working notes for NASA-Project.
 ### 2024-06-29
 - Unify the error message so the two paths can no longer disagree.
 - Rewrite the cold start so the ordering holds across runs.
+
+### 2024-08-27
+- Harden the input validation so the same input no longer produces two different results.
