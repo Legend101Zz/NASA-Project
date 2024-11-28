@@ -42,3 +42,7 @@ Working notes for NASA-Project.
 ### 2024-09-28
 - Hoist the pagination cursor so the cost is paid once instead of once per page.
 - Correct the cold start so a truncated input is rejected rather than silently accepted.
+
+### 2024-11-28
+- Rewrite the request handler so the ordering holds across runs.
+- Validate the dependency version so the old behaviour stays reachable behind the same flag.
