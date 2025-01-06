@@ -46,3 +46,7 @@ Working notes for NASA-Project.
 ### 2024-11-28
 - Rewrite the request handler so the ordering holds across runs.
 - Validate the dependency version so the old behaviour stays reachable behind the same flag.
+
+### 2025-01-06
+- Tighten the input validation so the error survives the round trip instead of being flattened.
+- Extract the write path so a failure names the thing that actually failed.
