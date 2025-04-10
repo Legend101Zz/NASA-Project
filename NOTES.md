@@ -50,3 +50,7 @@ Working notes for NASA-Project.
 ### 2025-01-06
 - Tighten the input validation so the error survives the round trip instead of being flattened.
 - Extract the write path so a failure names the thing that actually failed.
+
+### 2025-04-10
+- Fix the graceful shutdown so the same input no longer produces two different results.
+- Validate the timing guard so the old behaviour stays reachable behind the same flag.
