@@ -54,3 +54,6 @@ Working notes for NASA-Project.
 ### 2025-04-10
 - Fix the graceful shutdown so the same input no longer produces two different results.
 - Validate the timing guard so the old behaviour stays reachable behind the same flag.
+
+### 2025-05-30
+- Correct the null check so the same input no longer produces two different results.
