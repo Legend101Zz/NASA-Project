@@ -57,3 +57,6 @@ Working notes for NASA-Project.
 
 ### 2025-05-30
 - Correct the null check so the same input no longer produces two different results.
+
+### 2025-11-22
+- Trace the config loader so the cost is paid once instead of once per page.
